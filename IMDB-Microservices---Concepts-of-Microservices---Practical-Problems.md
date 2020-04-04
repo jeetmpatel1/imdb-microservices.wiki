@@ -1,4 +1,4 @@
-# ** Learnings about Microservices learnt over days of debugging **
+# **Microservice learned hard way**
 
 ### **Project associated readings**
 
